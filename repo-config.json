@@ -1,0 +1,69 @@
+{
+  "name": "project-template-repository",
+  "description": "Repository für Projekt-Templates",
+  "parameters": [
+    {
+      "name": "projectName",
+      "type": "string",
+      "required": true,
+      "description": "Name des zu erstellenden Projekts",
+      "example": "my-awesome-app"
+    },
+    {
+      "name": "projectDescription", 
+      "type": "string",
+      "required": true,
+      "description": "Kurze Beschreibung des Projekts",
+      "example": "Eine fantastische neue Anwendung"
+    },
+    {
+      "name": "authorName",
+      "type": "string", 
+      "required": true,
+      "description": "Name des Autors/Entwicklers",
+      "example": "Max Mustermann"
+    },
+    {
+      "name": "authorEmail",
+      "type": "string",
+      "required": true,
+      "description": "E-Mail des Autors",
+      "example": "max@example.com"
+    },
+    {
+      "name": "license",
+      "type": "select",
+      "required": false,
+      "default": "MIT",
+      "options": ["MIT", "Apache-2.0", "GPL-3.0", "BSD-3-Clause"],
+      "description": "Software-Lizenz für das Projekt"
+    },
+    {
+      "name": "includeTests",
+      "type": "boolean",
+      "required": false,
+      "default": true,
+      "description": "Sollen Test-Dateien erstellt werden?"
+    }
+  ],
+  "templates": [
+    {
+      "path": "templates/README.md.template",
+      "destination": "README.md"
+    },
+    {
+      "path": "templates/package.json.template", 
+      "destination": "package.json"
+    },
+    {
+      "path": "templates/LICENSE.template",
+      "destination": "LICENSE",
+      "condition": "license"
+    },
+    {
+      "path": "templates/test.js.template",
+      "destination": "test/{{projectName}}.test.js",
+      "condition": "includeTests"
+    }
+  ]
+}

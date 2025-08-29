@@ -1,0 +1,33 @@
+# {{projectName}}
+
+{{projectDescription}}
+
+## Autor
+**{{authorName}}** ({{authorEmail}})
+
+## Installation
+
+```bash
+npm install
+```
+
+## Verwendung
+
+```bash
+npm start
+```
+
+{{#if includeTests}}
+## Tests ausführen
+
+```bash
+npm test
+```
+{{/if}}
+
+## Lizenz
+{{#if license}}
+Dieses Projekt steht unter der {{license}} Lizenz.
+{{else}}
+Lizenz noch nicht festgelegt.
+{{/if}}

@@ -1,0 +1,15 @@
+const {{projectName}} = require('../index');
+
+describe('{{projectName}}', () => {
+  test('should be defined', () => {
+    expect({{projectName}}).toBeDefined();
+  });
+
+  test('should work correctly', () => {
+    // TODO: Implementiere Tests für {{projectName}}
+    expect(true).toBe(true);
+  });
+});
+
+// Erstellt von {{authorName}} ({{authorEmail}})
+// Projekt: {{projectDescription}}
